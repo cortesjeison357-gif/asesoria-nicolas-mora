@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Profesional | Servicios Contables y Técnicos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .soft-shadow {
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05);
+        }
+        .bg-soft-blue {
+            background-color: #f0f4f8;
+        }
+        .text-soft-blue {
+            color: #5a7d9a;
+        }
+        .btn-soft {
+            background-color: #7a9eb1;
+            transition: all 0.3s ease;
+        }
+        .btn-soft:hover {
+            background-color: #5a7d9a;
+            transform: translateY(-2px);
+        }
+        .btn-soft:disabled {
+            background-color: #cbd5e1;
+            cursor: not-allowed;
+            transform: none;
+        }
+        .input-focus:focus {
+            outline: none;
+            border-color: #7a9eb1;
+            box-shadow: 0 0 0 3px rgba(122, 158, 177, 0.2);
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-white/20">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold text-soft-blue tracking-tight">TuNombre.</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#inicio" class="hover:text-blue-400 transition">Inicio</a>
+                <a href="#sobre-mi" class="hover:text-blue-400 transition">Sobre mí</a>
+                <a href="#servicios" class="hover:text-blue-400 transition">Servicios</a>
+                <a href="#contacto" class="hover:text-blue-400 transition">Contacto</a>
+            </div>
+            <button class="md:hidden text-slate-600" id="mobile-menu-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1 space-y-6 text-center md:text-left">
+                <span class="inline-block px-4 py-1.5 bg-blue-100 text-blue-600 rounded-full text-xs font-semibold uppercase tracking-wider">Contabilidad & Soporte Tecnológico</span>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight">Soluciones <span class="text-soft-blue">integrales</span> para tu negocio.</h1>
+                <p class="text-lg text-slate-600 max-w-xl mx-auto md:mx-0">
+                    Estudiante de Contaduría Pública con habilidades técnicas para optimizar tanto tus finanzas como tus herramientas de trabajo.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="#contacto" class="btn-soft text-white px-8 py-3 rounded-2xl font-semibold soft-shadow">Contactar ahora</a>
+                    <a href="#servicios" class="bg-white border border-slate-200 text-slate-600 px-8 py-3 rounded-2xl font-semibold hover:bg-slate-50 transition">Ver servicios</a>
+                </div>
+            </div>
+            <div class="flex-1 relative">
+                <div class="w-64 h-64 md:w-80 md:h-80 bg-blue-200 rounded-[3rem] rotate-6 absolute -z-10 opacity-50 blur-2xl"></div>
+                <div class="w-64 h-64 md:w-80 md:h-80 bg-white rounded-[3rem] shadow-xl flex items-center justify-center border-4 border-white overflow-hidden">
+                    <img src="https://media.mdzol.com/p/06f4e65bd6a1748893cfcd3fbd4574b0/adjuntos/373/imagenes/001/830/0001830373/760x0/smart/betty-la-fea.jpg" alt="Mi Foto Profesional" class="object-cover h-full w-full opacity-95">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Compromiso y Precisión</h2>
+            <p class="text-slate-600 leading-relaxed text-lg mb-12">
+                Como estudiante avanzado de Contabilidad, mi objetivo es brindar transparencia y orden a tu negocio. Además de la gestión financiera, cuento con conocimientos técnicos para asegurar que tus equipos de cómputo funcionen correctamente, garantizando la continuidad de tu operación.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="p-6 bg-slate-50 rounded-3xl">
+                    <div class="text-soft-blue font-bold text-2xl mb-1">95%</div>
+                    <div class="text-xs text-slate-500 uppercase font-semibold">Precisión</div>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-3xl">
+                    <div class="text-soft-blue font-bold text-2xl mb-1">100%</div>
+                    <div class="text-xs text-slate-500 uppercase font-semibold">Ética</div>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-3xl">
+                    <div class="text-soft-blue font-bold text-2xl mb-1">24/7</div>
+                    <div class="text-xs text-slate-500 uppercase font-semibold">Atención</div>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-3xl">
+                    <div class="text-soft-blue font-bold text-2xl mb-1">+20</div>
+                    <div class="text-xs text-slate-500 uppercase font-semibold">Proyectos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">¿Cómo puedo ayudarte?</h2>
+                <p class="text-slate-500">Servicios diseñados para simplificar tu vida financiera y tecnológica.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Servicio 1 -->
+                <div class="bg-white p-6 rounded-3xl soft-shadow border border-slate-100 hover:border-blue-200 transition">
+                    <div class="w-10 h-10 bg-blue-50 rounded-2xl flex items-center justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-soft-blue" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Gestión Contable</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Organización de libros diarios, conciliaciones y estados financieros mensuales.
+                    </p>
+                </div>
+                <!-- Servicio 2 -->
+                <div class="bg-white p-6 rounded-3xl soft-shadow border border-slate-100 hover:border-green-200 transition">
+                    <div class="w-10 h-10 bg-green-50 rounded-2xl flex items-center justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Impuestos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Preparación de declaraciones de IVA y renta, asegurando cumplimiento legal.
+                    </p>
+                </div>
+                <!-- Servicio 3 -->
+                <div class="bg-white p-6 rounded-3xl soft-shadow border border-slate-100 hover:border-purple-200 transition">
+                    <div class="w-10 h-10 bg-purple-50 rounded-2xl flex items-center justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Asesoría</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Análisis de costos y márgenes para optimizar la rentabilidad de tu negocio.
+                    </p>
+                </div>
+                <!-- Servicio 4 -->
+                <div class="bg-white p-6 rounded-3xl soft-shadow border border-slate-100 hover:border-orange-200 transition">
+                    <div class="w-10 h-10 bg-orange-50 rounded-2xl flex items-center justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Soporte Técnico</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Mantenimiento preventivo de computadores, optimización de software y limpieza física.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">¿Listo para empezar?</h2>
+                <p class="text-slate-600 mb-8">
+                    Ya sea que necesites poner en orden tus cuentas o darle mantenimiento a tu herramienta de trabajo, estoy aquí para ayudarte.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-4 text-slate-600">
+                        <div class="w-10 h-10 bg-slate-100 rounded-xl flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <span>contacto@tunombre.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-10 rounded-[2.5rem] soft-shadow border border-slate-50 relative overflow-hidden">
+                <form id="contact-form" class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-2">Nombre completo</label>
+                        <input name="nombre" type="text" required placeholder="Tu nombre" class="w-full px-5 py-3 rounded-2xl bg-slate-50 border border-slate-200 input-focus transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-2">Correo electrónico</label>
+                        <input name="email" type="email" required placeholder="tu@email.com" class="w-full px-5 py-3 rounded-2xl bg-slate-50 border border-slate-200 input-focus transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-2">Servicio interesado</label>
+                        <select name="servicio" class="w-full px-5 py-3 rounded-2xl bg-slate-50 border border-slate-200 input-focus transition">
+                            <option value="gestion-contable">Gestión Contable</option>
+                            <option value="impuestos">Declaración de Impuestos</option>
+                            <option value="asesoria">Asesoría Financiera</option>
+                            <option value="mantenimiento">Mantenimiento de Cómputo</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-2">Mensaje</label>
+                        <textarea name="mensaje" rows="4" placeholder="¿En qué puedo ayudarte hoy?" class="w-full px-5 py-3 rounded-2xl bg-slate-50 border border-slate-200 input-focus transition"></textarea>
+                    </div>
+                    <button type="submit" class="w-full btn-soft text-white py-4 rounded-2xl font-bold shadow-lg shadow-blue-200 transition">
+                        Enviar solicitud
+                    </button>
+                    <div id="error-feedback" class="hidden text-red-500 text-center text-sm font-medium mt-2">
+                        Ocurrió un error al enviar los datos. Asegúrate de que el webhook esté activo en Make.
+                    </div>
+                </form>
+
+                <!-- Mensaje de Éxito -->
+                <div id="success-msg" class="hidden absolute inset-0 bg-white flex flex-col items-center justify-center text-center p-6 z-10">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">¡Solicitud recibida!</h3>
+                    <p class="text-slate-500">Los datos se han enviado correctamente a Make. Te contactaré pronto.</p>
+                    <button onclick="resetForm()" class="mt-6 text-soft-blue font-semibold hover:underline">Volver al formulario</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="py-12 bg-white border-t border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-xl font-bold text-soft-blue">TuNombre.</div>
+            <div class="text-slate-400 text-sm">© 2024 - Soluciones Contables y Técnicas</div>
+        </div>
+    </footer>
+
+    <script>
+        const contactForm = document.getElementById('contact-form');
+        const successMsg = document.getElementById('success-msg');
+        const errorFeedback = document.getElementById('error-feedback');
+        
+        const webhookUrl = 'https://hook.eu1.make.com/ctb72pr3hjoxow56v0dl01ew5xjbsvad';
+
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerText;
+            
+            submitBtn.disabled = true;
+            submitBtn.innerText = 'Enviando a Make...';
+            errorFeedback.classList.add('hidden');
+
+            const formData = new FormData(contactForm);
+            const payload = Object.fromEntries(formData.entries());
+
+            try {
+                // He modificado el envío para asegurar compatibilidad con el webhook
+                const response = await fetch(webhookUrl, {
+                    method: 'POST',
+                    headers: {
+                        'Accept': 'application/json',
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(payload),
+                    mode: 'cors'
+                });
+
+                if (response.ok || response.status === 200 || response.status === 202) {
+                    successMsg.classList.remove('hidden');
+                } else {
+                    const errorText = await response.text();
+                    console.warn('Respuesta del servidor no exitosa:', response.status, errorText);
+                    throw new Error(`Error ${response.status}: ${errorText}`);
+                }
+            } catch (error) {
+                console.error('Error detallado de envío:', error);
+                errorFeedback.innerText = `Error: ${error.message}. Verifica que el webhook esté activo.`;
+                errorFeedback.classList.remove('hidden');
+                submitBtn.disabled = false;
+                submitBtn.innerText = originalText;
+            }
+        });
+
+        function resetForm() {
+            contactForm.reset();
+            successMsg.classList.add('hidden');
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            submitBtn.disabled = false;
+            submitBtn.innerText = 'Enviar solicitud';
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
